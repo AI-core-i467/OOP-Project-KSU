@@ -19,7 +19,7 @@ A Sudoku game developed using **C++ and Object-Oriented Programming (OOP)** with
 - `GameController`: Handles game logic.
 - `SudokuWidget`: Displays the Sudoku board.
 - `MainWindow`: Manages the main GUI.
-- `SudokuGenerator.h`: Generate the values in the board.
+- `SudokuGenerator`: Generate the values in the board.
 
 ## Goal
 Applying OOP concepts and developing an interactive desktop application using C++ and Qt 6.
